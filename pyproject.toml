@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dfs-pipeline"
+version = "0.1.0"
+description = "Synthetic DraftKings DFS agentic pipeline"
+authors = [{name = "AutoGen"}]
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+dfs = "dfs.cli:app"
