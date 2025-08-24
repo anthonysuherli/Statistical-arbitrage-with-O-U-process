@@ -1,0 +1,8 @@
+# Ignore generated data
+/data/processed/
+/models/
+/predictions/
+/working/
+/outputs/
+__pycache__/
+*.pyc

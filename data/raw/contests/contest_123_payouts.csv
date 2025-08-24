@@ -1,0 +1,4 @@
+contest_id,place_from,place_to,payout_usd,rake_pct,entry_fee_usd,field_size
+contest_123,1,1,100,0.1,10,100
+contest_123,2,10,20,0.1,10,100
+contest_123,11,100,0,0.1,10,100
